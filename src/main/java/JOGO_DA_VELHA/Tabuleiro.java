@@ -1,4 +1,6 @@
 package JOGO_DA_VELHA;
+
+import java.sql.SQLOutput;
 import java.util.Scanner;
 
 public class Tabuleiro {
@@ -30,7 +32,10 @@ public class Tabuleiro {
 
 
             System.out.println("Jogador " + Jogador + " : ");
+
+            System.out.print("LINE: ");
             int linha = sc.nextInt();
+            System.out.print("COLUMN: ");
             int coluna = sc.nextInt();
             if (tabuleiro[linha][coluna] == ' ') {
                 tabuleiro[linha][coluna] = Jogador;
