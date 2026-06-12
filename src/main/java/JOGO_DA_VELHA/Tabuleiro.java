@@ -37,6 +37,13 @@ public class Tabuleiro {
             int linha = sc.nextInt();
             System.out.print("COLUMN: ");
             int coluna = sc.nextInt();
+
+            if (linha < 0 || linha >= tabuleiro.length ||
+                    coluna < 0 || coluna >= tabuleiro.length) {
+                System.out.println("posição invalida!");
+                continue;
+            }
+
             if (tabuleiro[linha][coluna] == ' ') {
                 tabuleiro[linha][coluna] = Jogador;
             } else {
